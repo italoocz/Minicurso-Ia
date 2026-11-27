@@ -1,0 +1,1 @@
+[$tlc-spec-lean](C:\Users\ARQUIVOS\\.codex\skills\tlc-spec-lean\SKILL.md) agora implemente o PB-02
